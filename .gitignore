@@ -4,3 +4,4 @@ state.json
 bot.log
 output/
 __pycache__/
+wallet.json
